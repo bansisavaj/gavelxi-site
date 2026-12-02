@@ -49,3 +49,6 @@ ol.steps h3{margin:0 0 8px;font-size:21px;color:var(--text)}
 ol.steps p{margin:0;color:var(--muted);font-size:16px;line-height:1.6}
 @media(max-width:860px){ol.steps{grid-template-columns:repeat(2,1fr);row-gap:36px}ol.steps:before{display:none}}
 @media(max-width:480px){ol.steps{grid-template-columns:1fr}}
+/* Shown inside the app (?app=1): no website header or footer, just the page */
+.app header.top,.app footer{display:none}
+.app .doc{padding-top:24px}
